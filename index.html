@@ -1,0 +1,106 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>域观 YUGUAN — AI Product Venture Studio</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;color-scheme:dark}body{margin:0;background:#050607;color:#fafafa;font:15px Arial,"PingFang SC","Microsoft YaHei",sans-serif}a,button{color:inherit;text-decoration:none;cursor:pointer}button{background:none;border:none;font:inherit;padding:0}header{height:100svh;min-height:580px;background:#020304;overflow:hidden;isolation:isolate;position:relative;display:grid;place-items:center}canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y;z-index:-1}canvas:active{cursor:grabbing}
+nav,.bottom{display:flex;align-items:center;justify-content:space-between;position:absolute;left:4.6%;right:4.6%;top:25px;font-size:14px}
+.logo,.row,.middle{display:flex;align-items:center;gap:14px}.logo{font:bold 21px Arial;letter-spacing:1px}.middle,.scroll{position:absolute;left:50%;transform:translateX(-50%);gap:3.6vw;white-space:nowrap}.middle a:hover,.more:hover{color:#adf3d9}
+.pill{background:white;color:#080909;display:inline-flex;align-items:center;gap:18px;border-radius:60px;padding:13px 23px;font-weight:600;font-size:14px;transition:.22s}.pill:hover{background:#c9f6de;transform:translateY(-2px)}.pill b{font:20px/18px Arial}.center{text-align:center;pointer-events:none;transform:translateY(1vh);text-shadow:0 1px 18px #000}.center h1{font-size:min(11.65vw,19svh);letter-spacing:.15em;text-indent:.15em;font-weight:750;line-height:1.04;margin:0 0 4.4svh}.center div{font:14px Arial;letter-spacing:.37em}.center p{font-size:clamp(15px,1.25vw,22px);letter-spacing:.11em;color:#e0e0e2;margin:4svh 0 0}
+.bottom{bottom:4%;top:auto;font:10px monospace;letter-spacing:.14em}.location i{display:inline-block;width:6px;height:6px;background:#bcf5de;border-radius:50%;box-shadow:0 0 11px #83f5cd99;margin-right:10px}.scroll{display:flex;align-items:center;gap:13px}.scroll span{font-size:21px;color:#aaa}.bottom button{font:12px Arial;letter-spacing:.1em}#pause{border:1px solid #666;border-radius:50%;width:36px;height:36px;font-weight:bold}.row{gap:22px}#menu{display:none}
+main,footer{width:min(1180px,88%);margin:auto}section{display:grid;grid-template-columns:28% 1fr;padding:clamp(64px,8vw,126px) 0;border-top:1px solid #2a2b2d}aside{font-size:14px;letter-spacing:.13em;color:#b8babb;padding-top:10px}article{max-width:760px}h2{font-size:clamp(32px,3.5vw,56px);letter-spacing:-.045em;line-height:1.23;margin:0 0 30px}h3,label{display:block;font-weight:550;font-size:22px;line-height:1.5;margin:45px 0 10px}article p,small{font-size:17px;color:#b6b8be;line-height:1.95;margin:12px 0}article>p:first-of-type{color:#e4e4e5;font-size:19px}.more{display:inline-block;border-bottom:1px solid #777;padding:8px 0;margin:16px 28px 0 0}summary{list-style:none;cursor:pointer;padding:22px 0;font-size:17px}summary::-webkit-details-marker{display:none}summary:after{content:'+';float:right}details[open] summary:after{content:'−'}details{border-bottom:1px solid #303134}#faq{scroll-margin-top:36px}small{display:block;font-size:14px}textarea{width:100%;resize:vertical;background:#101113;border:1px solid #343538;border-radius:9px;padding:14px;color:white;font:16px/1.5 inherit}#save{margin-top:22px}footer{display:flex;justify-content:space-between;border-top:1px solid #333;padding:38px 0 55px}
+@media(max-width:850px){.middle{display:none}.middle.open{display:flex;position:absolute;top:58px;background:#101114f7;padding:24px;border-radius:16px;flex-direction:column;gap:22px;width:100%}nav{z-index:3}#menu{display:block;font-size:20px}.logo{font-size:16px;gap:7px}.logo svg{width:29px}.pill{font-size:13px;padding:11px 16px;gap:10px}.row{gap:12px}.center h1{font-size:22vw}.center div{font-size:10px;letter-spacing:.28em}.center p{max-width:84vw;font-size:14px;line-height:1.8;margin:3vh auto 0;text-wrap:balance}.bottom{font-size:9px}.location time,.scroll{display:none}section{display:block}aside{margin-bottom:26px}article p,article>p:first-of-type{font-size:16px}h3,label{font-size:20px}summary{font-size:15px}footer{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+ 
+.middle{gap:2vw}.center div{font-weight:600}.center p{max-width:90vw;margin:3.2vh auto 0}.center .heroLinks{display:flex;justify-content:center;gap:28px;margin-top:26px;font:14px Arial;letter-spacing:.06em}.heroLinks a{pointer-events:auto;padding:7px 0;border-bottom:1px solid #ffffff70}
+section{scroll-margin-top:15px}#work{display:block;padding-top:70px}#work aside{margin-bottom:30px}.intro{max-width:790px;line-height:1.85;font-size:18px;color:#ced0d3;margin-bottom:38px}.projects{display:grid;grid-template-columns:1fr 1fr;gap:28px}.project{border:1px solid #303236;min-width:0;background:#0c0d0e}.project h3{margin:15px 0;font-size:clamp(22px,2.1vw,32px)}.project p{font-size:16px;line-height:1.8;color:#c4c6ca}.inner{padding:clamp(20px,2.6vw,38px)}.tag{font:12px monospace;color:#a9ddcc;letter-spacing:.08em}.art{display:block;width:100%;background:#111316}.project details{border-top:1px solid #36383b;border-bottom:0;margin-top:24px}.project strong{display:block;color:#fafafa;margin-top:14px}.project summary{padding-bottom:5px}.project[open]{height:auto}.projects{align-items:start}.role{padding:20px 0;border-top:1px solid #36373a;display:grid;grid-template-columns:28% 1fr;gap:10px}.role p,.role p:first-of-type{font-size:16px;margin:0;color:#c5c8cc}.role b{font-size:17px;line-height:1.8}.path{padding:20px 0;display:flex;flex-wrap:wrap;gap:14px;color:#b1dccf;font-size:14px;line-height:1.6}.jump{position:fixed;bottom:22px;right:22px;background:#141516e6;border:1px solid #45484c;border-radius:50%;width:42px;text-align:center;line-height:40px;z-index:4}.jump[hidden]{display:none}textarea{font:16px/1.6 Arial,sans-serif}footer{gap:15px;flex-wrap:wrap}summary{line-height:1.55}summary:after{margin-left:8px}
+@media(max-width:1050px){.middle{display:none}.middle.open{display:flex;position:absolute;top:58px;background:#101114fa;flex-direction:column;gap:20px;padding:24px;width:100%;border-radius:15px}nav{z-index:4}#menu{display:block;font-size:20px}}
+@media(max-width:760px){.projects,.role{grid-template-columns:1fr}.center .heroLinks{font-size:13px;margin-top:15px}.center p{max-width:83vw}.jump{bottom:12px;right:12px}.intro{font-size:16px}}
+ 
+.film{background:radial-gradient(ellipse at 95% 0%,#283133,transparent 56%),#0d1012;padding:clamp(22px,4vw,62px);border:1px solid #303637}.film h3{font-size:clamp(26px,3.25vw,48px);letter-spacing:-.035em;margin:30px 0 12px}.film p{max-width:650px;color:#c0c6ca;font-size:16px;line-height:1.9}.metrics{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #404547;padding-top:32px;margin-top:42px;color:#a9b1b7;font-size:clamp(11px,1.1vw,15px)}.metrics b{display:block;color:white;font:500 clamp(24px,5vw,76px) Arial;letter-spacing:-.04em;margin-bottom:12px}.metrics i{font:500 .43em Arial}#request{margin-top:20px}#request[open] summary:after{content:'−'}#request summary:after{content:'↗';margin:0}#request{border:none}#request summary{padding:14px 24px}
+ .film{background:linear-gradient(135deg,#141517,#080809)}.tag,.path,.metrics i{color:#dadcdf}.center p{letter-spacing:.09em}.role{padding:24px 0}#studio h2,#build h2{margin-bottom:36px}#build article>p{margin-bottom:32px}@media(max-width:600px){.center p{font-size:13px;letter-spacing:.02em}.center div{font-size:10px}}
+#about .identity{font-size:clamp(21px,2vw,29px);line-height:1.65;letter-spacing:-.015em}
+#about h2{font-size:clamp(44px,5vw,72px)}aside{letter-spacing:.06em}.photo{margin-top:22px;padding:clamp(22px,4vw,62px);border:1px solid #333;background:#090a0c}.photo h3{margin:18px 0 10px;font-size:30px}.photo p{color:#c4c8cf;line-height:1.9;max-width:660px;font-size:16px}#team .role:first-of-type{margin-top:36px}#quoteDraft summary{color:#aeb5be;font-size:14px}.middle{gap:2.2vw}@media(max-width:760px){aside{font-size:12px}.center p{max-width:82vw;line-height:1.8}.middle.open{gap:18px}}
+</style>
+<header id="home"><canvas aria-hidden="true"></canvas>
+<nav><a href="#home" class="logo"><svg viewBox="0 0 40 40" width="38" fill="none" stroke="white" stroke-width="1.8"><g transform="rotate(36 20 20)"><ellipse cx="20" cy="20" rx="15.5" ry="19"/><ellipse cx="20" cy="20" rx="10.8" ry="19"/><ellipse cx="20" cy="20" rx="4" ry="19"/></g></svg>YUGUAN</a><div class="middle"><a href="#about">关于域观</a><a href="#work">项目组合</a><a href="#team">团队</a><a href="#build">产品共建</a><a href="#terms">合作方式</a><a href="#faq">常见问题</a></div><div class="row"><button id="menu" aria-label="展开导航">☰</button><a class="pill" href="#apply">申请合作 <b>↗</b></a></div></nav>
+<div class="center"><h1>域观</h1><div>AI PRODUCT VENTURE STUDIO</div><p>我们是连续创业者，和你一起从零做出 AI 产品。</p></div><div class="bottom"><div class="location"><i></i>SHENZHEN, CN　<time></time></div><a class="scroll" href="#about">SCROLL <span>↓</span></a><div class="row"><button id="again">⟲　重播开场</button><button id="pause" aria-label="暂停动画">Ⅱ</button></div></div></header>
+<main>
+<section id="about"><aside>01　/　ABOUT US　　 关于域观</aside><article><h2>我们是域观。</h2>
+<p class="identity">域观是一家扎根深圳、面向全球的 AI 产品共建机构（AI Product Venture Studio），核心团队由连续创业者组成。</p>
+<p>我们自己开发、经营 AI 产品，也和深入了解用户的创业者一起创办新业务。早在产品有第一笔收入之前，域观的研发和市场团队就可以加入。</p>
+<p>你主导产品方向和经营。我们和你一起做出第一版，找到第一批用户，验证他们愿不愿意付费。双方按约定分担风险，分享收益。项目成熟后，可以独立经营。</p>
+<a class="more" href="#work">看我们做过的项目　↓</a><a class="more" href="#apply">和域观一起创业　↗</a></article></section>
+<section id="work"><aside>02　/　PORTFOLIO　　 项目组合</aside><h2>我们正在做的产品与业务</h2><div class="film"><div class="tag">SELECTED VENTURE　 /　 内容孵化</div><h3>AI 短剧孵化</h3><div class="metrics"><div><b>2 <i>个月</i></b>账号孵化周期</div><div><b>1 <i>亿+</i></b>累计播放量</div><div><b>6,000+</b>账号粉丝数</div></div></div><div class="photo"><div class="tag">IN DEVELOPMENT　 /　 发布筹备</div><h3>拍照产品</h3><p>在什么场景下，用户会主动换掉习惯的拍照工具？我们正在筹备首轮体验招募，计划跟踪用户从第一次拍摄到再次使用的全过程。</p></div></section>
+
+<section id="team"><aside>03　/　TEAM　　 团队介绍</aside><article><h2>和你一起做产品的人，<br>也都创过业。</h2>
+<p>域观的核心成员都是连续创业者。团队成员曾在字节跳动、Insta360（影石）、理想汽车等公司工作，多数毕业于香港中文大学、电子科技大学等高校。</p>
+<div class="role"><b>产品与创业</b><p>和你一起看用户怎么解决问题，决定第一版最值得做的功能，以及哪些可以先放下。</p></div>
+<div class="role"><b>技术与研发</b><p>评估模型效果、成本和工程难度，完成从原型、AI 接入到产品上线的开发工作。</p></div>
+<div class="role"><b>市场与增长</b><p>专业市场团队参与用户研究、产品定位和首发策划。上线后，和你一起看哪些渠道带来了持续使用和付费的用户。</p></div></article></section>
+<section id="studio"><aside>04　/　FOUNDERS　　 合作对象</aside><article><h2>你比大多数人更了解谁？</h2><p>也许你在一个行业里工作多年，知道哪一步最耗时间。也许你已经有了原型，正想弄清为什么有人愿意试，却没人付费。</p><p>如果你能找到这些用户，愿意亲自验证一个判断，也准备长期经营这款产品，我们想认识你。</p><a class="more" href="#apply">聊聊你的项目　↗</a></article></section>
+<section id="build"><aside>05　/　STUDIO　　 产品共建</aside><article><h2>从原型到第一笔收入</h2><p>在产品产生收入之前，域观就参与研发。</p><div class="role"><b>01　验证需求</b><p>一起访谈用户，找到最值得改善的一步。</p></div><div class="role"><b>02　定义产品</b><p>你决定首版功能，我们评估模型能力、成本和研发周期。</p></div><div class="role"><b>03　开发上线</b><p>域观组织研发，按需接入 AI 模型、数据分析和支付。你邀请首批用户试用。</p></div><div class="role"><b>04　验证付费</b><p>一起测试定价和获客渠道，根据真实使用、留存与付费决定下一步。</p></div><a href="#terms" class="more">了解合作方式　↓</a></article></section><section id="terms"><aside>06　/　TERMS　　 合作方式</aside><article><h2>共同投入，分担风险</h2><p>你主导产品和经营，域观投入研发团队，承担约定范围内的风险。项目成熟后可独立经营。</p><h3>利润分成</h3><p>按实际投入协商分成比例，提前约定成本、利润核算与结算方式。</p><h3>股权合作</h3><p>结合已有成果、双方职责和长期投入协商股权，明确知识产权与交接安排。</p><h3 id="faq">创业者常问的问题</h3><details><summary>还没有收入，可以聊吗？</summary><p>可以。我们会先了解你接触过哪些用户、他们现在怎么解决问题，以及你准备怎样验证付费意愿。</p></details><details><summary>需要先付开发费吗？</summary><p>是否需要现金投入、哪些成本由谁支付，要结合首版范围和双方投入具体商定。利润分成或股权合作本身并不代表所有费用都由域观承担。</p></details><details><summary>如果第一版没人付费，怎么办？</summary><p>一起看用户在哪一步放弃，再判断是调整产品、继续验证，还是暂停投入。域观承担双方约定范围内的风险。</p></details><details><summary>产品成熟后，能独立经营吗？</summary><p>可以。双方需要结合项目情况，商定后续研发、运营交接和原有合作权益如何安排。</p></details><details><summary>域观会直接投资或帮忙融资吗？</summary><p>投资与融资服务根据项目需要单独评估。产品共建本身不包含投资或融资承诺。</p></details><details><summary>已经有技术团队，还适合共建吗？</summary><p>可以先说说现有团队做到了哪一步，接下来最难的决定是什么。我们会一起判断还有哪些具体工作需要共同投入。</p></details><details><summary>想法还没公开，要提供完整资料吗？</summary><p>第一次交流可以只介绍用户场景、已做的验证和需要的支持。源代码、客户名单或未公开数据可以等双方明确保密和使用范围后再讨论。</p></details><a class="more" href="#apply">聊聊你的项目　↗</a></article></section><section id="apply"><aside>07　/　APPLY　　 申请合作</aside><article><h2>BUILD WHAT’S NEXT.</h2><p>与优秀的创业者一起，创造改变亿万人生活的 AI 产品。</p><p>还没有收入，也可以从一次真实的用户经历聊起。</p><details id="request"><summary class="pill">申请合作</summary><div class="path">介绍项目　→　交流问题与进展　→　评估投入　→　商定合作方案</div><label>怎么称呼你？如何联系你？<small>留下姓名或常用称呼，以及邮箱或微信，方便我们继续交流。</small><textarea rows="2" name="q2" required></textarea></label><label>你想为谁做这款产品？<small>尽量说得具体。比如“每周要整理十几份客户访谈的产品研究员”。</small><textarea rows="2" name="q4" required></textarea></label><label>他们现在怎么解决这个问题？<small>描述最近一次发生的情境。哪一步最麻烦？要花多少时间？有没有为其他办法付过钱？</small><textarea rows="2" name="q6" required></textarea></label><label>你希望产品带来什么变化？<small>试着用一句话描述用户使用前后的差别。例如“研究员点击报告中的结论，就能听到对应的访谈原声”。</small><textarea rows="2" name="q8" required></textarea></label><label>你已经验证了什么？<small>可以写一次访谈、一次试用或一笔订单。也欢迎附上原型、演示视频或产品链接。</small><textarea rows="2" name="q10" required></textarea></label><label>你准备负责什么，希望域观一起做什么？<small>介绍你和团队的经验、能投入的时间，以及最希望一起解决的产品、技术或经营问题。</small><textarea rows="2" name="q12" required></textarea></label><button class="pill" id="save">下载项目介绍　↓</button><small>内容仅保存在你的设备上，暂未接入在线提交。</small></details></article></section></main><a class="jump" href="#home" hidden aria-label="回到顶部">↑</a><footer><a href="#work">项目组合</a><a href="#terms">合作方式</a><a href="#team">团队介绍</a>YUGUAN　 /　 深圳 · 中国 <a href="#home">返回顶部 ↑</a></footer>
+<script>
+const $=s=>document.querySelector(s),c=$('canvas'),g=c.getContext('2d'),pi=Math.PI;
+let w,h,layers=[],seed=9,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,visible=true,t=0,frame,last=0,open=playing?0:1,x=0,y=0,ax=0,ay=0,start=null;
+function rnd(){return (seed=seed*16807%2147483647)/2147483647}
+function curve(a,x){let u=Math.min(.999999,Math.max(0,x))*(a.length-1),i=Math.floor(u),z=u-i,b=a[i],e=a[i+1],m=(e-(a[i-1]??b))*.5,n=((a[i+2]??e)-b)*.5;return b+z*(m+z*(3*(e-b)-2*m-n+z*(2*(b-e)+m+n)))}
+function resize(){
+let k=Math.min(2,devicePixelRatio,2200/c.clientWidth);w=c.width=Math.round(c.clientWidth*k);h=c.height=Math.round(c.clientHeight*k);layers=[];seed=33;
+function wave(A,B,count,power,fold=0){
+let layer=document.createElement('canvas');layer.width=w;layer.height=h;let ctx=layer.getContext('2d'),im=ctx.createImageData(w,h),buf=im.data;
+let N=count*Math.min(1.6,w*h/1730000);
+for(let i=0;i<N;i++){
+let u=rnd()*1.12-.06,v=.5-.5*Math.cos(pi*rnd()),xx=u+fold*Math.sin(v*pi)*Math.sin(u*5+.6),a=curve(A,u),b=curve(B,u);
+let yy=a+(b-a)*v+.033*Math.sin(u*11+v*3)*Math.sin(v*pi);
+if(w/h<1)yy=.5+(yy-.5)*1.13;
+let spray=(rnd()+rnd()+rnd()-1.5)*(.005+.083*rnd()**6);
+let ix=Math.floor((xx+spray*.35)*w),iy=Math.floor((yy+spray)*h);
+if(ix<0||ix>=w||iy<0||iy>=h)continue;
+let index=4*(iy*w+ix),val=power*(.12+.88*rnd()**2)*(.52+.65*Math.abs(2*v-1));
+buf[index]=231;buf[index+1]=242;buf[index+2]=255;buf[index+3]+=val;
+}
+ctx.putImageData(im,0,0);
+if(layers.length===3){
+ const u=.725,base=curve(B,u);
+ ctx.save();ctx.translate(w*u,h*(w/h<1?.5+(base-.5)*1.13:base));
+ const scale=Math.min(1.18,Math.max(.64,c.clientWidth/1340))*k;
+ ctx.scale(scale,scale);ctx.rotate(-.065);
+ ctx.fillStyle='#eef5ff';ctx.globalAlpha=.93;
+ ctx.fill(new Path2D('M-19 -4 Q-3 -1 19 -5 L12 0 Q1 2 -14 0 Z M-2 -7 L-2 -35 Q-6 -22 -17 -6 Q-10 -9 -2 -7Z'));
+ ctx.globalAlpha=.68;ctx.fill(new Path2D('M1 -29 Q6 -16 15 -8 L1 -7 Z'));
+ ctx.globalAlpha=.9;ctx.strokeStyle='#fff';ctx.lineWidth=.75;ctx.stroke(new Path2D('M-1 -37V-3 M-1 -36l-7 2 7 1'));
+ ctx.restore()
+}
+layers.push(layer)
+}
+wave([.19,.065,.07,.13,.21,.28,.22,.16,.12,.10],[.43,.33,.32,.23,.12,.11,.1,.1,.085,.06],172000,70,.035);
+wave([.47,.31,.245,.17,.125,.105,.10,.104,.092,.058],[.418,.409,.415,.36,.38,.35,.315,.35,.395,.50],340000,161,-.055);
+wave([.52,.295,.305,.32,.267,.23,.244,.208,.217,.205],[.42,.41,.416,.36,.37,.35,.318,.35,.39,.49],156000,128,.046);
+wave([.53,.76,.80,.78,.733,.70,.698,.723,.76,.80],[.83,.915,.875,.87,.84,.767,.728,.72,.754,.79],265000,179,.056);
+wave([.85,.894,.825,.78,.748,.66,.615,.57,.565,.53],[.82,.91,.87,.823,.786,.796,.845,.839,.803,.744],201000,98,-.06);
+wave([.52,.41,.445,.553,.646,.717,.77,.825,.86,.89],[.845,.91,.902,.855,.83,.785,.747,.732,.723,.71],107000,114,-.16);
+draw()
+}
+function draw(){
+g.clearRect(0,0,w,h);g.globalCompositeOperation='lighter';
+layers.forEach((l,i)=>{
+let s=i<3?-1:1,zoom=1.045+.012*Math.sin(t*.35+i);
+g.globalAlpha=.98;g.drawImage(l,w*(1-zoom)/2+ax*(i+1)*.105,h*(1-zoom)/2+s*(1-open)**3*h*.48+Math.sin(t*.49+i*1.7)*h*.012+ay*(i+2)*.09,w*zoom,h*zoom)
+})
+}
+function loop(now){if(!playing||!visible)return;
+let dt=Math.min(50,now-last);if(dt>=30){last=now;t+=dt*.001;open=Math.min(1,open+dt/1700);ax+=(x-ax)*.13;ay+=(y-ay)*.13;draw()}frame=requestAnimationFrame(loop)}
+function sync(){cancelAnimationFrame(frame);$('#pause').textContent=playing?'Ⅱ':'▶';$('#pause').ariaLabel=playing?'暂停动画':'播放动画';if(playing&&visible)frame=requestAnimationFrame(loop)}
+$('#again').onclick=()=>{open=t=0;playing=true;sync()};$('#pause').onclick=()=>{playing=!playing;sync()};
+c.onpointerdown=e=>{start=[e.clientX,e.clientY];c.setPointerCapture(e.pointerId)};
+c.onpointermove=e=>{if(start){x=(e.clientX-start[0])*.18*w/c.clientWidth;y=(e.clientY-start[1])*.24*h/c.clientHeight}};
+c.onlostpointercapture=()=>{x=y=0;start=null};
+let timer;window.onresize=()=>{clearTimeout(timer);timer=setTimeout(resize,180)};resize();new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()}).observe(c);
+function clock(){$('time').textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Shanghai'})}clock();setInterval(clock,1000);
+$('#menu').onclick=()=>$('.middle').classList.toggle('open');$('.middle').onclick=()=>$('.middle').classList.remove('open');
+window.addEventListener('scroll',()=>$('.jump').hidden=scrollY<innerHeight*.8);
+const requestBox=$('#request');
+document.querySelectorAll('a[href="#apply"]').forEach(link=>link.addEventListener('click',e=>{
+ e.preventDefault();requestBox.open=true;$('#apply').scrollIntoView({block:'start'});
+}));
+requestBox.ontoggle=()=>requestBox.querySelector('summary').textContent=requestBox.open?'收起申请':'申请合作';
+$('#save').onclick=()=>{let a=document.createElement('a'),v='域观产品共建申请'+'\n\n'+[...document.querySelectorAll('textarea')].map(e=>e.parentNode.firstChild.textContent+'\n'+e.value).join('\n\n');a.href=URL.createObjectURL(new Blob([v],{type:'text/plain;charset=utf-8'}));a.download='域观-项目介绍.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+</script></html>
