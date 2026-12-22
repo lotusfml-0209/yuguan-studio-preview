@@ -37,7 +37,12 @@ section{scroll-margin-top:15px}#work{display:block;padding-top:70px}#work aside{
 @media(max-width:630px){.marks{gap:6px}.marks img,.schools img{height:62px;padding:10px 8%}.marks img.li{padding:16px 8%}.marks figcaption{font-size:11px}}
 #team .marks{row-gap:22px}.marks img.jd{padding:26px 12%}.marks img.nio{filter:brightness(0) invert(1);background:transparent}.marks figure:has(.nio){background:linear-gradient(#151718 98px,transparent 98px);border-radius:7px}#rallyvero{display:grid;grid-template-columns:43% 57%;background:#070d13;align-items:center;overflow:hidden;border:1px solid #273039;margin:0 0 22px;scroll-margin-top:18px}.robotcopy{padding:clamp(24px,3vw,48px) 0 clamp(24px,3vw,48px) clamp(24px,3vw,48px)}.robotcopy h3{font:650 clamp(30px,3.4vw,55px)/1.15 Arial;letter-spacing:-.05em;margin:22px 0 8px}.robotcopy b{font-size:19px}.robotcopy p{font-size:15px;line-height:1.8;color:#bdc8d3;margin:15px 0}.robotcopy .tag,.rstatus{color:#d1f958;font-size:12px;letter-spacing:.1em}.rstatus{margin-top:22px}.robotvisual{position:relative;overflow:hidden;aspect-ratio:1.52;mask-image:linear-gradient(90deg,transparent,#000 16%),linear-gradient(transparent,#000 12%,#000 88%,transparent);mask-composite:intersect}.robotvisual img{position:absolute;max-width:none;width:149%;left:-45.6%;top:-22%;height:auto;clip-path:polygon(38% 0,100% 0,100% 100%,0 100%,0 56%,38% 56%)}.robotvisual small{position:absolute;bottom:11%;right:6%;font:10px monospace;color:#bec8ce}
 @media(max-width:850px){#rallyvero{grid-template-columns:1fr}.robotcopy{padding:26px}.robotvisual{grid-row:1}.robotvisual small{font-size:9px}}@media(max-width:630px){.marks img.jd{padding:15px}.marks figure:has(.nio){background:linear-gradient(#151718 62px,transparent 62px)}} 
-.insta-box{background:#151718;border-radius:7px;isolation:isolate}.marks img.insta-full{object-fit:contain;padding:6px 14% 20px;background:white;filter:invert(1);mix-blend-mode:screen}@media(max-width:630px){.marks img.insta-full{padding:4px 8% 12px}}</style>
+.insta-box{background:#151718;border-radius:7px;isolation:isolate}.marks img.insta-full{object-fit:contain;padding:6px 14% 20px;background:white;filter:invert(1);mix-blend-mode:screen}@media(max-width:630px){.marks img.insta-full{padding:4px 8% 12px}}</style><style>
+#about{padding-bottom:clamp(18px,3vw,44px)}
+canvas.yg-bits{display:block;position:relative;inset:auto;z-index:0;cursor:default;pointer-events:none;width:100%;grid-column:1/-1;height:clamp(165px,23vw,320px);margin-top:clamp(20px,3vw,48px)}
+#build canvas.yg-bits{width:94%;height:auto;aspect-ratio:1;margin:54px 0 0 -6%}
+@media(max-width:850px){#build canvas.yg-bits{display:none}}
+</style>
 <header id="home"><canvas aria-hidden="true"></canvas>
 <nav><a href="#home" class="logo"><svg viewBox="0 0 40 40" width="38" fill="none" stroke="white" stroke-width="1.8"><g transform="rotate(36 20 20)"><ellipse cx="20" cy="20" rx="15.5" ry="19"/><ellipse cx="20" cy="20" rx="10.8" ry="19"/><ellipse cx="20" cy="20" rx="4" ry="19"/></g></svg>YUGUAN</a><div class="middle"><a href="#about">关于域观</a><a href="#founder">创始人宣言</a><a href="#work">项目组合</a><a href="#team">团队</a><a href="#build">产品共建</a><a href="#terms">合作方式</a><a href="#faq">常见问题</a></div><div class="row"><button id="menu" aria-label="展开导航">☰</button><a class="pill" href="#apply">申请合作 <b>↗</b></a></div></nav>
 <div class="center"><h1>域观</h1><div>AI PRODUCT VENTURE STUDIO</div><p>BUILD WHAT’S NEXT.</p></div><div class="bottom"><div class="location"><i></i>SHENZHEN, CN　<time></time></div><a class="scroll" href="#about">SCROLL <span>↓</span></a><div class="row"><button id="again">⟲　重播开场</button><button id="pause" aria-label="暂停动画">Ⅱ</button></div></div></header>
@@ -45,7 +50,7 @@ section{scroll-margin-top:15px}#work{display:block;padding-top:70px}#work aside{
 <section id="about"><aside>01　/　ABOUT US　　 关于域观</aside><article><h2>我们是谁</h2>
 <p class="identity">域观是一家立足深圳、面向全球的 AI 产品孵化机构（AI Product Venture Studio）。</p>
 <p>我们与早期创业者从 0 到 1 共建产品。研发与市场团队全程参与，从原型开发到商业化验证，陪伴项目走向独立经营。</p>
-<a class="more" href="#work">查看项目组合　↓</a><a class="more" href="#apply">和域观一起创业　↗</a></article></section>
+<a class="more" href="#work">查看项目组合　↓</a><a class="more" href="#apply">和域观一起创业　↗</a></article><canvas class="yg-bits" aria-hidden="true"></canvas></section>
 <section id="founder" aria-labelledby="founder-title">
 <aside>02　/　FOUNDER’S NOTE</aside><h2 id="founder-title">创始人宣言</h2>
 <div class="manifest">
@@ -71,7 +76,7 @@ section{scroll-margin-top:15px}#work{display:block;padding-top:70px}#work aside{
 <div class="role"><b>动手能力</b><p>有了想法，你会去见用户、做原型，让真实反馈改变下一版。</p></div>
 <div class="role"><b>韧性</b><p>第一次尝试没有奏效，你能找到原因，换条路径继续试。</p></div>
 <a class="more" href="#apply">申请共建　↗</a></article></section>
-<section id="build"><aside>06　/　STUDIO　　 产品共建</aside><article><h2>从原型到第一笔收入</h2><p>在产品产生收入之前，域观就参与研发。</p><div class="role"><b>01　验证需求</b><p>一起访谈用户，找到最值得改善的一步。</p></div><div class="role"><b>02　定义产品</b><p>你决定首版功能，我们评估模型能力、成本和研发周期。</p></div><div class="role"><b>03　开发上线</b><p>域观组织研发，按需接入 AI 模型、数据分析和支付。你邀请首批用户试用。</p></div><div class="role"><b>04　验证付费</b><p>一起测试定价和获客渠道，根据真实使用、留存与付费决定下一步。</p></div><a href="#terms" class="more">了解合作方式　↓</a></article></section><section id="terms"><aside>07　/　TERMS　　 合作方式</aside><article><h2>共同投入，分担风险</h2><p>你主导产品和经营，域观投入研发团队，承担约定范围内的风险。项目成熟后可独立经营。</p><h3>利润分成</h3><p>按实际投入协商分成比例，提前约定成本、利润核算与结算方式。</p><h3>股权合作</h3><p>结合已有成果、双方职责和长期投入协商股权，明确知识产权与交接安排。</p><h3 id="faq">创业者常问的问题</h3><details><summary>还没有收入，可以聊吗？</summary><p>可以。我们会先了解你接触过哪些用户、他们现在怎么解决问题，以及你准备怎样验证付费意愿。</p></details><details><summary>需要先付开发费吗？</summary><p>是否需要现金投入、哪些成本由谁支付，要结合首版范围和双方投入具体商定。利润分成或股权合作本身并不代表所有费用都由域观承担。</p></details><details><summary>如果第一版没人付费，怎么办？</summary><p>一起看用户在哪一步放弃，再判断是调整产品、继续验证，还是暂停投入。域观承担双方约定范围内的风险。</p></details><details><summary>产品成熟后，能独立经营吗？</summary><p>可以。双方需要结合项目情况，商定后续研发、运营交接和原有合作权益如何安排。</p></details><details><summary>域观会直接投资或帮忙融资吗？</summary><p>投资与融资服务根据项目需要单独评估。产品共建本身不包含投资或融资承诺。</p></details><details><summary>已经有技术团队，还适合共建吗？</summary><p>可以先说说现有团队做到了哪一步，接下来最难的决定是什么。我们会一起判断还有哪些具体工作需要共同投入。</p></details><details><summary>想法还没公开，要提供完整资料吗？</summary><p>第一次交流可以只介绍用户场景、已做的验证和需要的支持。源代码、客户名单或未公开数据可以等双方明确保密和使用范围后再讨论。</p></details><a class="more" href="#apply">聊聊你的项目　↗</a></article></section><section id="apply"><aside>08　/　APPLY　　 申请合作</aside><article><h2>与域观一起创业</h2><p>与优秀的创业者一起，创造改变亿万人生活的 AI 产品。</p><p>申请时，告诉我们你发现了什么，已经动手试过什么。</p><details id="request"><summary class="pill">申请合作</summary><div class="path">介绍项目　→　交流问题与进展　→　评估投入　→　商定合作方案</div><label>怎么称呼你？如何联系你？<small>留下姓名或常用称呼，以及邮箱或微信，方便我们继续交流。</small><textarea rows="2" name="q2" required></textarea></label><label>你想为谁做这款产品？<small>尽量说得具体。比如“每周要整理十几份客户访谈的产品研究员”。</small><textarea rows="2" name="q4" required></textarea></label><label>他们现在怎么解决这个问题？<small>描述最近一次发生的情境。哪一步最麻烦？要花多少时间？有没有为其他办法付过钱？</small><textarea rows="2" name="q6" required></textarea></label><label>你希望产品带来什么变化？<small>试着用一句话描述用户使用前后的差别。例如“研究员点击报告中的结论，就能听到对应的访谈原声”。</small><textarea rows="2" name="q8" required></textarea></label><label>你已经动手做了什么？<small>分享一次实验、一个原型，或一条改变你判断的用户反馈。</small><textarea rows="2" name="q10" required></textarea></label><label>你准备负责什么，希望域观一起做什么？<small>介绍你和团队的经验、能投入的时间，以及最希望一起解决的产品、技术或经营问题。</small><textarea rows="2" name="q12" required></textarea></label><button class="pill" id="save">下载项目介绍　↓</button><small>内容仅保存在你的设备上，暂未接入在线提交。</small></details></article></section></main><a class="jump" href="#home" hidden aria-label="回到顶部">↑</a><footer><a href="#work">项目组合</a><a href="#terms">合作方式</a><a href="#team">团队介绍</a>YUGUAN　 /　 深圳 · 中国 <a href="#home">返回顶部 ↑</a></footer>
+<section id="build"><aside>06　/　STUDIO　　 产品共建<canvas class="yg-bits" aria-hidden="true"></canvas></aside><article><h2>从原型到第一笔收入</h2><p>在产品产生收入之前，域观就参与研发。</p><div class="role"><b>01　验证需求</b><p>一起访谈用户，找到最值得改善的一步。</p></div><div class="role"><b>02　定义产品</b><p>你决定首版功能，我们评估模型能力、成本和研发周期。</p></div><div class="role"><b>03　开发上线</b><p>域观组织研发，按需接入 AI 模型、数据分析和支付。你邀请首批用户试用。</p></div><div class="role"><b>04　验证付费</b><p>一起测试定价和获客渠道，根据真实使用、留存与付费决定下一步。</p></div><a href="#terms" class="more">了解合作方式　↓</a></article></section><section id="terms"><aside>07　/　TERMS　　 合作方式</aside><article><h2>共同投入，分担风险</h2><p>你主导产品和经营，域观投入研发团队，承担约定范围内的风险。项目成熟后可独立经营。</p><h3>利润分成</h3><p>按实际投入协商分成比例，提前约定成本、利润核算与结算方式。</p><h3>股权合作</h3><p>结合已有成果、双方职责和长期投入协商股权，明确知识产权与交接安排。</p><h3 id="faq">创业者常问的问题</h3><details><summary>还没有收入，可以聊吗？</summary><p>可以。我们会先了解你接触过哪些用户、他们现在怎么解决问题，以及你准备怎样验证付费意愿。</p></details><details><summary>需要先付开发费吗？</summary><p>是否需要现金投入、哪些成本由谁支付，要结合首版范围和双方投入具体商定。利润分成或股权合作本身并不代表所有费用都由域观承担。</p></details><details><summary>如果第一版没人付费，怎么办？</summary><p>一起看用户在哪一步放弃，再判断是调整产品、继续验证，还是暂停投入。域观承担双方约定范围内的风险。</p></details><details><summary>产品成熟后，能独立经营吗？</summary><p>可以。双方需要结合项目情况，商定后续研发、运营交接和原有合作权益如何安排。</p></details><details><summary>域观会直接投资或帮忙融资吗？</summary><p>投资与融资服务根据项目需要单独评估。产品共建本身不包含投资或融资承诺。</p></details><details><summary>已经有技术团队，还适合共建吗？</summary><p>可以先说说现有团队做到了哪一步，接下来最难的决定是什么。我们会一起判断还有哪些具体工作需要共同投入。</p></details><details><summary>想法还没公开，要提供完整资料吗？</summary><p>第一次交流可以只介绍用户场景、已做的验证和需要的支持。源代码、客户名单或未公开数据可以等双方明确保密和使用范围后再讨论。</p></details><a class="more" href="#apply">聊聊你的项目　↗</a></article></section><section id="apply"><aside>08　/　APPLY　　 申请合作</aside><article><h2>与域观一起创业</h2><p>与优秀的创业者一起，创造改变亿万人生活的 AI 产品。</p><p>申请时，告诉我们你发现了什么，已经动手试过什么。</p><details id="request"><summary class="pill">申请合作</summary><div class="path">介绍项目　→　交流问题与进展　→　评估投入　→　商定合作方案</div><label>怎么称呼你？如何联系你？<small>留下姓名或常用称呼，以及邮箱或微信，方便我们继续交流。</small><textarea rows="2" name="q2" required></textarea></label><label>你想为谁做这款产品？<small>尽量说得具体。比如“每周要整理十几份客户访谈的产品研究员”。</small><textarea rows="2" name="q4" required></textarea></label><label>他们现在怎么解决这个问题？<small>描述最近一次发生的情境。哪一步最麻烦？要花多少时间？有没有为其他办法付过钱？</small><textarea rows="2" name="q6" required></textarea></label><label>你希望产品带来什么变化？<small>试着用一句话描述用户使用前后的差别。例如“研究员点击报告中的结论，就能听到对应的访谈原声”。</small><textarea rows="2" name="q8" required></textarea></label><label>你已经动手做了什么？<small>分享一次实验、一个原型，或一条改变你判断的用户反馈。</small><textarea rows="2" name="q10" required></textarea></label><label>你准备负责什么，希望域观一起做什么？<small>介绍你和团队的经验、能投入的时间，以及最希望一起解决的产品、技术或经营问题。</small><textarea rows="2" name="q12" required></textarea></label><button class="pill" id="save">下载项目介绍　↓</button><small>内容仅保存在你的设备上，暂未接入在线提交。</small></details></article></section></main><a class="jump" href="#home" hidden aria-label="回到顶部">↑</a><footer><a href="#work">项目组合</a><a href="#terms">合作方式</a><a href="#team">团队介绍</a>YUGUAN　 /　 深圳 · 中国 <a href="#home">返回顶部 ↑</a></footer>
 <script>
 const $=s=>document.querySelector(s),c=$('canvas'),g=c.getContext('2d'),pi=Math.PI;
 let w,h,layers=[],seed=9,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,visible=true,t=0,frame,last=0,open=playing?0:1,x=0,y=0,ax=0,ay=0,start=null;
@@ -138,4 +143,73 @@ document.querySelectorAll('a[href="#apply"]').forEach(link=>link.addEventListene
 }));
 requestBox.ontoggle=()=>requestBox.querySelector('summary').textContent=requestBox.open?'收起申请':'申请合作';
 $('#save').onclick=()=>{let a=document.createElement('a'),v='域观产品共建申请'+'\n\n'+[...document.querySelectorAll('textarea')].map(e=>e.parentNode.firstChild.textContent+'\n'+e.value).join('\n\n');a.href=URL.createObjectURL(new Blob([v],{type:'text/plain;charset=utf-8'}));a.download='域观-项目介绍.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+</script><script>
+(()=>{
+const motion=matchMedia('(prefers-reduced-motion: reduce)'),{sin,cos,PI}=Math;
+document.querySelectorAll('.yg-bits').forEach(el=>{
+ const ring=el.parentElement.tagName==='ASIDE',ctx=el.getContext('2d');
+ let w,h,size,visible=false,frame,last=-100,time=0,dx=0,dy=0,px=0,py=0;
+ const area=el.closest('section');
+ area.addEventListener('pointermove',e=>{
+  const r=el.getBoundingClientRect();
+  dx=Math.min(1,Math.max(-1,2*(e.clientX-r.left)/w-1));
+  dy=Math.min(1,Math.max(-1,2*(e.clientY-r.top)/h-1));
+ });
+ area.addEventListener('pointerleave',()=>dx=dy=0);
+ function draw(){
+  if(!w||!h)return;
+  ctx.clearRect(0,0,w,h);
+  px+=(dx-px)*.075;py+=(dy-py)*.075;
+  const t=time*.65;
+  function bit(x,y,a,i){
+   if(a<.035)return;
+   ctx.globalAlpha=Math.min(.93,a);
+   ctx.fillText((Math.sin(i*245.34+t*.64)>0?'1':'0'),x,y);
+  }
+  if(ring){
+   const tilt=.72+.23*sin(t*.6)+py*.28,rot=t*.26+px*.45;
+   for(let i=0;i<60;i++)for(let j=0;j<14;j++){
+    const u=i*PI/30+rot,v=j*PI/7+t*.39+2*u;
+    const r=.325+.111*cos(v),x=r*cos(u),y=r*sin(u),z=.111*sin(v);
+    const b=y*cos(tilt)-z*sin(tilt),depth=y*sin(tilt)+z*cos(tilt);
+    bit(w*(.5+x*.9+b*.436),h*(.5+b*.9-x*.436),(.55+depth)*(.64+.32*cos(v-1)),i*14+j);
+   }
+  }else{
+   const nx=Math.ceil(w/size),ny=Math.round(h/size);
+   for(let i=0;i<nx;i++)for(let j=0;j<ny;j++){
+    const u=i/nx,v=j/ny,k=u*8-t*.6+px*.42;
+    const mid=.49+.136*sin(k)+.061*cos(k*1.86+t);
+    const d=(v-mid)/(.19+.066*sin(k*1.53+t*.4));
+    const glow=.5+.5*cos(k*2.35+v*6+t*1.6);
+    const id=i*337+j,noise=.5+.5*sin(id*38.81);
+    const a=Math.exp(-d*d*1.35)*(.22+.62*glow+.28*noise)*Math.min(1,u*9,(1-u)*9,v*9,(1-v)*9);
+    const drift=Math.min(1,d*d*.52);
+    bit((i+.5)*w/nx+size*(.39*sin(v*7+k)+drift*sin(id+t)),(j+.5)*h/ny+size*(.42*cos(k*1.3+v*4)+drift*cos(id+t)+py*.65),a,id);
+   }
+  }
+ }
+ function tick(now){
+  if(now-last>=40){time+=Math.min(.07,(now-last)/1000);last=now;draw()}
+  frame=requestAnimationFrame(tick);
+ }
+ function syncBits(){
+  cancelAnimationFrame(frame);
+  if(!visible||!w||document.hidden)return;
+  if(motion.matches||!playing)draw();else frame=requestAnimationFrame(tick);
+ }
+ new ResizeObserver(()=>{
+  w=el.clientWidth;h=el.clientHeight;
+  const ratio=Math.min(devicePixelRatio,2);
+  el.width=Math.round(w*ratio);el.height=Math.round(h*ratio);
+  ctx.setTransform(ratio,0,0,ratio,0,0);
+  size=ring?Math.max(8,w/33):Math.min(17,Math.max(10,w/83));
+  ctx.font='500 '+size*.87+'px monospace';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle='#e1e7ef';
+  draw();syncBits();
+ }).observe(el);
+ new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;syncBits()}).observe(el);
+ motion.addEventListener('change',syncBits);
+ document.addEventListener('visibilitychange',syncBits);
+ for(const id of ['pause','again'])document.getElementById(id).addEventListener('click',syncBits);
+});
+})();
 </script></html>
